@@ -1,6 +1,13 @@
 
 # Footer with privacy notice
+import streamlit as st
+
+st.title("AI Guardian MVP")
+
 st.divider()
+
+st.write("Welcome to the AI Guardian prototype.")
+
 st.markdown("""
 <div style='text-align: center; padding: 2rem; background-color: #f8f9fa; border-radius: 10px;'>
     <h4>🔒 Privacy-First Design</h4>
